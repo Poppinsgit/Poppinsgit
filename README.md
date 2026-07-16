@@ -1,12 +1,6 @@
 <h1 align="center">Hi 👋, I'm Shaik Afreen Banu</h1>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Engineer;Computer+Vision+%7C+NLP+%7C+Python;Building+Real-World+AI+Projects;Always+Learning+Something+New+🚀" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://github.com/Poppinsgit">
     <img src="https://komarev.com/ghpvc/?username=Poppinsgit&label=Profile+Views&color=0e75b6&style=flat" />
   </a>
@@ -95,17 +89,6 @@ Desktop voice assistant powered by NLP.
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Poppinsgit&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Poppinsgit&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
 
 # 🔥 GitHub Streak
 
@@ -117,15 +100,6 @@ Desktop voice assistant powered by NLP.
 
 ---
 
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Poppinsgit&theme=tokyonight&margin-w=15&margin-h=15"/>
-
-</p>
-
----
 
 ## 🌸 Let's Connect
 
